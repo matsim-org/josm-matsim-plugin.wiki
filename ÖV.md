@@ -26,3 +26,8 @@ beinhalten. Des Weiteren soll diese Relation in der Regel drei Elemente beinhalt
 
 Um diese Informationen zusammenzuhalten wurde eine Helferklasse definiert (OsmConvertDefaults.Stop), die die drei Elemente der Relation innerhalb eines Objektes zusammenfasst. Für jede Haltestelle wird ein solches Objekt erzeugt und mit einer Id gemapt und im aktuellen Layer "gespeichert".
 
+TO DO:
+- übernehmen einzelner Stops beim ConvertTask
+- konvertieren einzelner Stops mit Standard OSM Tag Schema an gleicher Stelle im NewConverter wie die neue Konvertierung von Stops
+- anpassen des NetworkListeners
+
