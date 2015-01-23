@@ -8,6 +8,9 @@ Gesetzt ist, dass wir das bestehende TransitSchedule-Format auch editieren könn
 
 Der Rest ist klar: die route-Relation von OSM beinhaltet die Platform-Nodes und die Links für den Fahrweg.
 
+Es gilt das offiziell [empfohlene OSM Schema](http://wiki.openstreetmap.org/wiki/Proposed_features/Public_Transport)
+
+***
 
 UPDATE 14.01.2015 
 
@@ -26,8 +29,20 @@ beinhalten. Des Weiteren soll diese Relation in der Regel drei Elemente beinhalt
 
 Um diese Informationen zusammenzuhalten wurde eine Helferklasse definiert (OsmConvertDefaults.Stop), die die drei Elemente der Relation innerhalb eines Objektes zusammenfasst. Für jede Haltestelle wird ein solches Objekt erzeugt und mit einer Id gemapt und im aktuellen Layer "gespeichert".
 
+***
+
+UPDATE 23.01.2015
+
+Das Konvertieren sowie Editieren einzelner Stops ist nun unabhängig von den Routen und Linien möglich.
+
+
 TO DO:
-- übernehmen einzelner Stops beim ConvertTask
-- konvertieren einzelner Stops mit Standard OSM Tag Schema an gleicher Stelle im NewConverter wie die neue Konvertierung von Stops
-- anpassen des NetworkListeners
+* Anpassen des Converters sowie des Listeners für das Handhaben von Linien und Routen im neuen Schema 
+
+
+
+
+
+
+
 
