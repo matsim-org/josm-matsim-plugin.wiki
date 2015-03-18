@@ -1,3 +1,10 @@
+Zwei Möglichkeiten zum Konvertieren von ÖV-Stops:
+(wie üblich)
+
+Entweder der OSM-Node erzeugt die StopFacility. Die muss an einem Link sein, und dieser Link kann eigentlich nur eine Schleife sein, die von diesem Node zu diesem Node geht. Die Facility und die Schleife könnten unabhängig von Route Relations erzeugt werden. Es gibt die Facility nur einmal.
+
+Oder die Route Relation erzeugt die Facilities. Die Facilities sind dann Route-Spezifisch. Es muss nicht am Netzwerk herumgebastelt werden (d.h. Editieren der Transit-Gegenstände verändert das Netz nicht). Problem an der Einfahrt (an welchen Link kommt der erste Stop?). Wenn wir dann einen neuen Link erzeugen würden, wäre der Vorteil nicht mehr so richtig da.
+
 Kai: Die Koordinaten, die in der StopFacility stehen, sind da, wo der Nutzer einsteigt.
 
 Wir wollen zwei Möglichkeiten unterstützen:
